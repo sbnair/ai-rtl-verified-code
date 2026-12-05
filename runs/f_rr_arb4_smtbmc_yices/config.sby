@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 20
+[engines]
+smtbmc yices
+[script]
+read_verilog -formal -DFORMAL rr_arb4.v
+read_verilog -formal -DFORMAL h_rr_arb4.v
+prep -top h_rr_arb4
+[files]
+/home/claude/airtl/cand/rr_arb4.v
+/home/claude/airtl/harness/h_rr_arb4.v
+/home/claude/airtl/harness/check.vh

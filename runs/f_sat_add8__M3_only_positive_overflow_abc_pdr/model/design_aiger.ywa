@@ -1,0 +1,32 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "latch_count": 0,
+  "input_count": 17,
+  "clocks": [],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\a"]},
+    {"input": 1, "offset": 1, "path": ["\\a"]},
+    {"input": 2, "offset": 2, "path": ["\\a"]},
+    {"input": 3, "offset": 3, "path": ["\\a"]},
+    {"input": 4, "offset": 4, "path": ["\\a"]},
+    {"input": 5, "offset": 5, "path": ["\\a"]},
+    {"input": 6, "offset": 6, "path": ["\\a"]},
+    {"input": 7, "offset": 7, "path": ["\\a"]},
+    {"input": 8, "offset": 0, "path": ["\\b"]},
+    {"input": 9, "offset": 1, "path": ["\\b"]},
+    {"input": 10, "offset": 2, "path": ["\\b"]},
+    {"input": 11, "offset": 3, "path": ["\\b"]},
+    {"input": 12, "offset": 4, "path": ["\\b"]},
+    {"input": 13, "offset": 5, "path": ["\\b"]},
+    {"input": 14, "offset": 6, "path": ["\\b"]},
+    {"input": 15, "offset": 7, "path": ["\\b"]},
+    {"input": 16, "offset": 0, "path": ["\\clk"]}
+  ],
+  "seqs": [],
+  "inits": [],
+  "asserts": [
+    ["\\_witness_", "\\check_h_sat_add8_v_8_assert_12"]
+  ],
+  "assumes": []
+}

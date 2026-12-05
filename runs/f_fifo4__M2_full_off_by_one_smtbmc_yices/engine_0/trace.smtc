@@ -1,0 +1,42 @@
+initial
+assume (= [dut.count] #b000)
+assume (= [dut.rd] #b10)
+assume (= [dut.wr] #b00)
+assume (= [init] true)
+assume (= [n] #b000)
+assume (= [q0] #b11111001)
+assume (= [q1] #b10000110)
+assume (= [q2] #b00000000)
+assume (= [q3] #b00000000)
+assume (= (select [dut.mem] #b10) #b00111001)
+assume (= (select [dut.mem] #b00) #b11111001)
+
+state 0
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 1
+assume (= [clk] false)
+assume (= [din] #b11111011)
+assume (= [pop] false)
+assume (= [push] true)
+
+state 2
+assume (= [clk] false)
+assume (= [din] #b01111011)
+assume (= [pop] false)
+assume (= [push] true)
+
+state 3
+assume (= [clk] false)
+assume (= [din] #b11111011)
+assume (= [pop] false)
+assume (= [push] true)
+
+state 4
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)

@@ -1,0 +1,8 @@
+# running in runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/src/
+read_verilog -formal -DFORMAL sat_add8__M1_wraps_no_saturation.v
+read_verilog -formal -DFORMAL h_sat_add8.v
+prep -top h_sat_add8
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,8 @@
+# running in runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/model/
+read_rtlil design_prep.il
+hierarchy -smtcheck
+delete */t:$print
+formalff -assume
+dffunmap
+stat
+write_smt2 -wires design_smt2.smt2

@@ -1,0 +1,17 @@
+input 0 0 clk
+input 1 0 req
+input 2 1 req
+input 3 2 req
+input 4 3 req
+init 5 0 last
+init 6 1 last
+init 7 0 dut.last
+init 8 1 dut.last
+invlatch 0 0 dut.rst
+invlatch 0 0 init
+invlatch 0 0 rst
+latch 1 0 last
+latch 2 1 last
+latch 3 0 dut.last
+latch 4 1 dut.last
+ninitff 5

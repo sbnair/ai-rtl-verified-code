@@ -1,0 +1,107 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `h_sat_add8'. Setting top module to h_sat_add8.
+
+2.1. Analyzing design hierarchy..
+Top module:  \h_sat_add8
+Used module:     \sat_add8
+
+2.2. Analyzing design hierarchy..
+Top module:  \h_sat_add8
+Used module:     \sat_add8
+Removed 0 unused modules.
+Module h_sat_add8 directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== h_sat_add8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       12 wires
+      124 wire bits
+        8 public wires
+      113 public wire bits
+        3 ports
+       17 port bits
+        7 cells
+        1   $add
+        1   $assert
+        1   $eq
+        1   $gt
+        1   $lt
+        2   $mux
+        1 submodules
+        1   sat_add8
+
+=== sat_add8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+       43 wire bits
+        4 public wires
+       33 public wire bits
+        3 ports
+       24 port bits
+        5 cells
+        1   $add
+        1   $gt
+        1   $lt
+        2   $mux
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       12 h_sat_add8
+        5 sat_add8
+
+        +----------Count including submodules.
+        | 
+       19 wires
+      167 wire bits
+       12 public wires
+      146 public wire bits
+        6 ports
+       41 port bits
+        - memories
+        - memory bits
+        - processes
+       12 cells
+        2   $add
+        1   $assert
+        1   $eq
+        2   $gt
+        2   $lt
+        4   $mux
+        1 submodules
+        1   sat_add8
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module sat_add8.
+Creating SMT-LIBv2 representation of module h_sat_add8.
+
+End of script. Logfile hash: 3547351990, time: 0.00s, user: 0.01s, system: 0.00s, MEM: 16.24 MB peak
+Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 49% 2x write_smt2 (0 sec), 20% 2x read_rtlil (0 sec), ...

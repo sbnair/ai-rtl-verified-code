@@ -1,0 +1,354 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: evcnt16.v
+Parsing formal Verilog input from `evcnt16.v' to AST representation.
+Generating RTLIL representation for module `\evcnt16'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: h_evcnt16.v
+Parsing formal Verilog input from `h_evcnt16.v' to AST representation.
+Generating RTLIL representation for module `\h_evcnt16'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \h_evcnt16
+Used module:     \evcnt16
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \h_evcnt16
+Used module:     \evcnt16
+Removed 0 unused modules.
+Module h_evcnt16 directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $h_evcnt16.v:7$proc$9 in module h_evcnt16.
+Marked 1 switch rules as full_case in process $evcnt16.v:3$proc$2 in module evcnt16.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 6 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\h_evcnt16.$h_evcnt16.v:5$proc$24'.
+  Set init value: \init = 1'1
+Found init rule in `\h_evcnt16.$h_evcnt16.v:4$proc$23'.
+  Set init value: \cycle = 0
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~5 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:5$proc$24'.
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:4$proc$23'.
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:4$proc$22'.
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:4$proc$21'.
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:9$proc$14'.
+     1/2: $h_evcnt16.v:9$assert$18_EN
+     2/2: $h_evcnt16.v:9$assert$16_EN
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:7$proc$9'.
+     1/1: $0\n[16:0]
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:5$proc$8'.
+Creating decoders for process `\h_evcnt16.$h_evcnt16.v:4$proc$6'.
+Creating decoders for process `\evcnt16.$evcnt16.v:3$proc$2'.
+     1/1: $0\cnt[15:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\h_evcnt16.\first_fail' from process `\h_evcnt16.$h_evcnt16.v:4$proc$22'.
+No latch inferred for signal `\h_evcnt16.\fails' from process `\h_evcnt16.$h_evcnt16.v:4$proc$21'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\h_evcnt16.\n' using process `\h_evcnt16.$h_evcnt16.v:7$proc$9'.
+  created $dff cell `$procdff$39' with positive edge clock.
+Creating register for signal `\h_evcnt16.\init' using process `\h_evcnt16.$h_evcnt16.v:5$proc$8'.
+  created $dff cell `$procdff$40' with positive edge clock.
+Creating register for signal `\h_evcnt16.\cycle' using process `\h_evcnt16.$h_evcnt16.v:4$proc$6'.
+  created $dff cell `$procdff$41' with positive edge clock.
+Creating register for signal `\evcnt16.\cnt' using process `\evcnt16.$evcnt16.v:3$proc$2'.
+  created $dff cell `$procdff$42' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `h_evcnt16.$h_evcnt16.v:5$proc$24'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:4$proc$23'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:4$proc$22'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:4$proc$21'.
+Found and cleaned up 1 empty switch in `\h_evcnt16.$h_evcnt16.v:9$proc$14'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:9$proc$14'.
+Found and cleaned up 2 empty switches in `\h_evcnt16.$h_evcnt16.v:7$proc$9'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:7$proc$9'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:5$proc$8'.
+Removing empty process `h_evcnt16.$h_evcnt16.v:4$proc$6'.
+Found and cleaned up 2 empty switches in `\evcnt16.$evcnt16.v:3$proc$2'.
+Removing empty process `evcnt16.$evcnt16.v:3$proc$2'.
+Cleaned up 5 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module h_evcnt16.
+<suppressed ~2 debug messages>
+Optimizing module evcnt16.
+
+3.3. Executing FUTURE pass.
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module h_evcnt16.
+Optimizing module evcnt16.
+
+3.5. Executing CHECK pass (checking for obvious problems).
+Checking module h_evcnt16...
+Checking module evcnt16...
+Found and reported 0 problems.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \h_evcnt16..
+Finding unused cells or wires in module \evcnt16..
+Removed 3 unused cells and 21 unused wires.
+<suppressed ~6 debug messages>
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module h_evcnt16.
+Optimizing module evcnt16.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\h_evcnt16'.
+Computing hashes of 16 cells of `\h_evcnt16'.
+Finding duplicate cells in `\h_evcnt16'.
+Finding identical cells in module `\evcnt16'.
+Computing hashes of 7 cells of `\evcnt16'.
+Finding duplicate cells in `\evcnt16'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \h_evcnt16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \evcnt16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \h_evcnt16.
+  Optimizing cells in module \evcnt16.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\h_evcnt16'.
+Computing hashes of 16 cells of `\h_evcnt16'.
+Finding duplicate cells in `\h_evcnt16'.
+Computing hashes of 15 cells of `\h_evcnt16'.
+Finding duplicate cells in `\h_evcnt16'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\evcnt16'.
+Computing hashes of 7 cells of `\evcnt16'.
+Finding duplicate cells in `\evcnt16'.
+Removed a total of 1 cells.
+
+3.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \h_evcnt16..
+Finding unused cells or wires in module \evcnt16..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module h_evcnt16.
+Optimizing module evcnt16.
+
+3.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \h_evcnt16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \evcnt16..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \h_evcnt16.
+  Optimizing cells in module \evcnt16.
+Performed a total of 0 changes.
+
+3.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\h_evcnt16'.
+Computing hashes of 15 cells of `\h_evcnt16'.
+Finding duplicate cells in `\h_evcnt16'.
+Finding identical cells in module `\evcnt16'.
+Computing hashes of 7 cells of `\evcnt16'.
+Finding duplicate cells in `\evcnt16'.
+Removed a total of 0 cells.
+
+3.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \h_evcnt16..
+Finding unused cells or wires in module \evcnt16..
+
+3.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module h_evcnt16.
+Optimizing module evcnt16.
+
+3.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 31 bits (of 32) from port B of cell h_evcnt16.$h_evcnt16.v:7$add$12 ($add).
+Removed top 15 bits (of 32) from port Y of cell h_evcnt16.$h_evcnt16.v:7$add$12 ($add).
+Removed top 15 bits (of 32) from wire h_evcnt16.$h_evcnt16.v:7$add$12_Y.
+Removed top 15 bits (of 16) from port B of cell evcnt16.$evcnt16.v:5$add$5 ($add).
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \h_evcnt16..
+Finding unused cells or wires in module \evcnt16..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.11. Executing OPT pass (performing simple optimizations).
+
+3.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module h_evcnt16.
+Optimizing module evcnt16.
+
+3.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\h_evcnt16'.
+Computing hashes of 15 cells of `\h_evcnt16'.
+Finding duplicate cells in `\h_evcnt16'.
+Finding identical cells in module `\evcnt16'.
+Computing hashes of 7 cells of `\evcnt16'.
+Finding duplicate cells in `\evcnt16'.
+Removed a total of 0 cells.
+
+3.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \h_evcnt16..
+Finding unused cells or wires in module \evcnt16..
+
+3.11.4. Finished fast OPT passes.
+
+3.12. Executing SORT pass.
+
+3.13. Printing statistics.
+
+=== evcnt16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       10 wires
+       70 wire bits
+        5 public wires
+       20 public wire bits
+        5 ports
+       20 port bits
+        7 cells
+        1   $add
+        1   $dff
+        1   $eq
+        1   $logic_and
+        1   $logic_not
+        2   $mux
+
+=== h_evcnt16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      190 wire bits
+       10 public wires
+      118 public wire bits
+        2 ports
+        2 port bits
+       14 cells
+        1   $add
+        2   $check
+        2   $dff
+        3   $eq
+        1   $logic_and
+        4   $mux
+        1   $ne
+        1 submodules
+        1   evcnt16
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       21 h_evcnt16
+        7 evcnt16
+
+        +----------Count including submodules.
+        | 
+       29 wires
+      260 wire bits
+       15 public wires
+      138 public wire bits
+        7 ports
+       22 port bits
+        - memories
+        - memory bits
+        - processes
+       21 cells
+        2   $add
+        2   $check
+        3   $dff
+        4   $eq
+        2   $logic_and
+        1   $logic_not
+        6   $mux
+        1   $ne
+        1 submodules
+        1   evcnt16
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module evcnt16...
+Checking module h_evcnt16...
+Found and reported 0 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `h_evcnt16'. Setting top module to h_evcnt16.
+
+4.1. Analyzing design hierarchy..
+Top module:  \h_evcnt16
+Used module:     \evcnt16
+
+4.2. Analyzing design hierarchy..
+Top module:  \h_evcnt16
+Used module:     \evcnt16
+Removed 0 unused modules.
+Module h_evcnt16 directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 255e09623d, time: 0.01s, user: 0.02s, system: 0.00s, MEM: 18.65 MB peak
+Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 17% 5x opt_clean (0 sec), 17% 4x read_verilog (0 sec), ...

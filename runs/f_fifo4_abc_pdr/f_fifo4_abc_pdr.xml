@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-02T18:40:01" hostname="vm" package="f_fifo4_abc_pdr" id="0" name="default" tests="1" errors="0" failures="0" time="2" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="default" time="2">
+</testcase>
+<system-out>SBY 18:39:59 [runs/f_fifo4_abc_pdr] Removing directory '/home/claude/airtl/runs/f_fifo4_abc_pdr'.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] Copy '/home/claude/airtl/cand/fifo4.v' to '/home/claude/airtl/runs/f_fifo4_abc_pdr/src/fifo4.v'.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] Copy '/home/claude/airtl/harness/h_fifo4.v' to '/home/claude/airtl/runs/f_fifo4_abc_pdr/src/h_fifo4.v'.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] Copy '/home/claude/airtl/harness/check.vh' to '/home/claude/airtl/runs/f_fifo4_abc_pdr/src/check.vh'.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: abc pdr
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] base: starting process &quot;cd runs/f_fifo4_abc_pdr/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] base: finished (returncode=0)
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] prep: starting process &quot;cd runs/f_fifo4_abc_pdr/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] prep: finished (returncode=0)
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: starting process &quot;cd runs/f_fifo4_abc_pdr/model; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\clk like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\push like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\pop like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [0] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [1] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [2] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [3] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [4] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [5] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [6] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating undriven bit h_fifo4.\din [7] like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: Warning: Treating a total of 11 undriven bits in h_fifo4 like $anyseq.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] aig: finished (returncode=0)
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: starting process &quot;cd runs/f_fifo4_abc_pdr; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'&quot;
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: ======== ABC command line &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 179. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 1 : 0 7                                                                 1     8      0.00 sec  T/O =  0  PRV =  0
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 2 : 0 3 28 ~1                                                            2    31      0.01 sec  T/O =  0  PRV =  0
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 3 : 0 3 22 61 ~1                                                         2    38      0.03 sec  T/O =  0  PRV =  0
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 4 : 0 3 22 78 132 ~1                                                     5    53      0.10 sec  T/O =  0  PRV =  0
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Proved output 0 in frame 4.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Proved output 1 in frame 4.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Proved output 2 in frame 4.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 5 : 0 3 22 57 124 206 ~7                                                 3    68      0.20 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 6 : 0 3 22 57 99 246 54 ~12                                              6    73      0.27 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Timing out on output 3 in frame 6 (retrying in next anytime pass).
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 6 : 0 3 22 57 99 246 54 ~12                                              0    73      0.27 sec  T/O =  1  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 7 : 0 3 22 57 99 203 83 6 ~11                                            0    73      0.30 sec  T/O =  1  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: All outputs solved or timed out in frame 7.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 1 : 0 262 ~13                                                            0     0      0.04 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 2 : 0 1 261 ~13                                                          0     0      0.04 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 3 : 0 1 2 259 ~13                                                        0     0      0.04 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 4 : 0 1 2 2 257 ~13                                                      0     0      0.04 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 5 : 0 1 2 2 17 240 ~13                                                   0     0      0.05 sec  T/O =  0  PRV =  3
+SBY 18:39:59 [runs/f_fifo4_abc_pdr] engine_0: 6 : 0 1 2 2 17 205 299 ~13                                               4    72      0.20 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 7 : 0 1 2 2 17 126 296 81 ~13                                            4    73      0.33 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: Timing out on output 3 in frame 7 (retrying in next anytime pass).
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 7 : 0 1 2 2 17 126 296 81 ~13                                            0    73      0.33 sec  T/O =  1  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 8 : 0 1 2 2 17 126 200 150 9 ~15                                         0    73      0.37 sec  T/O =  1  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: All outputs solved or timed out in frame 8.
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 1 : 0 507 ~15                                                            0     0      0.07 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 2 : 0 1 506 ~15                                                          0     0      0.07 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 3 : 0 1 2 504 ~15                                                        0     0      0.07 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 4 : 0 1 2 2 502 ~15                                                      0     0      0.07 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 5 : 0 1 2 2 17 485 ~15                                                   0     0      0.09 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 6 : 0 1 2 2 17 126 359 ~15                                               0     0      0.09 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 7 : 0 1 2 2 17 137 263 372 ~15                                           5    59      0.25 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 8 : 0 1 2 2 17 137 151 385 435 ~15                                       7    72      0.58 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 9 : 0 1 2 2 17 137 135 165 282 187 ~35                                   3    72      0.69 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: Timing out on output 3 in frame 9 (retrying in next anytime pass).
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 9 : 0 1 2 2 17 137 135 165 282 187 ~35                                   0    72      0.69 sec  T/O =  1  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 10 : 0 1 2 2 17 137 135 164 282 72 0 ~150                                 0    72      0.76 sec  T/O =  1  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: All outputs solved or timed out in frame 10.
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 1 : 0 812 ~142                                                           0     0      0.12 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 2 : 0 1 811 ~142                                                         0     0      0.12 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 3 : 0 1 2 809 ~142                                                       0     0      0.13 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 4 : 0 1 2 2 807 ~142                                                     0     0      0.13 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 5 : 0 1 2 2 17 790 ~142                                                  0     0      0.13 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 6 : 0 1 2 2 17 137 653 ~142                                              0     0      0.14 sec  T/O =  0  PRV =  3
+SBY 18:40:00 [runs/f_fifo4_abc_pdr] engine_0: 7 : 0 1 2 2 17 137 135 518 ~142                                          0     0      0.16 sec  T/O =  0  PRV =  3
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: 8 : 0 1 2 2 17 137 135 164 354 ~142                                      0     0      0.19 sec  T/O =  0  PRV =  3
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: 9 : 0 1 2 2 17 137 135 202 327 357 ~142                                  6    67      0.45 sec  T/O =  0  PRV =  3
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: 10 : 0 1 2 2 17 137 135 139 76 131 377 ~223                               4    69      0.64 sec  T/O =  0  PRV =  3
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: 11 : 0 1 2 2 17 137 135 138 33 47 86 190 ~522                             4    69      0.82 sec  T/O =  0  PRV =  3
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Proved output 3 in frame 11.
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: 12 : 0 1 2 2 17 137 135 138 0 0 0 0 72 ~629                               0    69      0.88 sec  T/O =  0  PRV =  4
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Block = 1058  Oblig =  3002  Clause =  2231  Call = 31207 (sat=67.8%)  Cex =   0  Start =  88
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: SAT solving =     1.59 sec ( 68.28 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: unsat     =     0.30 sec ( 12.80 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: sat       =     1.29 sec ( 55.48 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Generalize  =     0.92 sec ( 39.51 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Push clause =     0.64 sec ( 27.46 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Ternary sim =     0.05 sec (  2.33 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Containment =     0.00 sec (  0.14 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: CNF compute =     0.04 sec (  1.77 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: TOTAL       =     2.32 sec (100.00 %)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Property proved.  Time =     2.33 sec
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Counter-example is not available.
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: finished (returncode=0)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] engine_0: Status returned by engine: PASS
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] summary: engine_0 (abc pdr) returned PASS
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] summary: engine_0 did not produce any traces
+SBY 18:40:01 [runs/f_fifo4_abc_pdr] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

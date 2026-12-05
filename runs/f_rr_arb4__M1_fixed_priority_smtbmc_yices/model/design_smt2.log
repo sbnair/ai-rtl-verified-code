@@ -1,0 +1,133 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `h_rr_arb4'. Setting top module to h_rr_arb4.
+
+2.1. Analyzing design hierarchy..
+Top module:  \h_rr_arb4
+Used module:     \rr_arb4
+
+2.2. Analyzing design hierarchy..
+Top module:  \h_rr_arb4
+Used module:     \rr_arb4
+Removed 0 unused modules.
+Module h_rr_arb4 directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== h_rr_arb4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+      220 wire bits
+       13 public wires
+      105 public wire bits
+        2 ports
+        5 port bits
+       19 cells
+        2   $add
+        1   $and
+        1   $anyinit
+        1   $assert
+        1   $assume
+        1   $eq
+        1   $ff
+        6   $mux
+        2   $not
+        1   $reduce_or
+        1   $shl
+        1   $shr
+        1 submodules
+        1   rr_arb4
+
+=== rr_arb4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       45 wires
+      234 wire bits
+        7 public wires
+       46 public wire bits
+        4 ports
+       10 port bits
+       41 cells
+        3   $add
+        3   $and
+        1   $anyinit
+        1   $assume
+        3   $logic_and
+        3   $logic_not
+        8   $mux
+        4   $neg
+        4   $not
+        3   $or
+        4   $shift
+        4   $shiftx
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       60 h_rr_arb4
+       41 rr_arb4
+
+        +----------Count including submodules.
+        | 
+       70 wires
+      454 wire bits
+       20 public wires
+      151 public wire bits
+        6 ports
+       15 port bits
+        - memories
+        - memory bits
+        - processes
+       60 cells
+        5   $add
+        4   $and
+        2   $anyinit
+        1   $assert
+        2   $assume
+        1   $eq
+        1   $ff
+        3   $logic_and
+        3   $logic_not
+       14   $mux
+        4   $neg
+        6   $not
+        3   $or
+        1   $reduce_or
+        4   $shift
+        4   $shiftx
+        1   $shl
+        1   $shr
+        1 submodules
+        1   rr_arb4
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module rr_arb4.
+Creating SMT-LIBv2 representation of module h_rr_arb4.
+
+End of script. Logfile hash: 20857822c8, time: 0.00s, user: 0.00s, system: 0.01s, MEM: 16.65 MB peak
+Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 47% 2x write_smt2 (0 sec), 24% 2x read_rtlil (0 sec), ...

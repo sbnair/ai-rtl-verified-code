@@ -1,0 +1,8 @@
+# running in runs/f_rr_arb4__M2_search_starts_at_last_smtbmc_yices/model/
+read_rtlil design_prep.il
+hierarchy -smtcheck
+delete */t:$print
+formalff -assume
+dffunmap
+stat
+write_smt2 -wires design_smt2.smt2

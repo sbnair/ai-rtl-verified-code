@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 20
+[engines]
+smtbmc yices
+[script]
+read_verilog -formal -DFORMAL fifo4__M3_pop_when_empty_underflows.v
+read_verilog -formal -DFORMAL h_fifo4.v
+prep -top h_fifo4
+[files]
+/home/claude/airtl/mut/fifo4__M3_pop_when_empty_underflows.v
+/home/claude/airtl/harness/h_fifo4.v
+/home/claude/airtl/harness/check.vh

@@ -1,0 +1,8 @@
+# running in runs/f_fifo4__M3_pop_when_empty_underflows_smtbmc_yices/src/
+read_verilog -formal -DFORMAL fifo4__M3_pop_when_empty_underflows.v
+read_verilog -formal -DFORMAL h_fifo4.v
+prep -top h_fifo4
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

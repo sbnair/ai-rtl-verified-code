@@ -1,0 +1,6 @@
+initial
+
+state 0
+assume (= [a] #b10010100)
+assume (= [b] #b10010100)
+assume (= [clk] false)

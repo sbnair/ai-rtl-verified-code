@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 20
+[engines]
+smtbmc yices
+[script]
+read_verilog -formal -DFORMAL rr_arb4__M1_fixed_priority.v
+read_verilog -formal -DFORMAL h_rr_arb4.v
+prep -top h_rr_arb4
+[files]
+/home/claude/airtl/mut/rr_arb4__M1_fixed_priority.v
+/home/claude/airtl/harness/h_rr_arb4.v
+/home/claude/airtl/harness/check.vh

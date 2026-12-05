@@ -1,0 +1,16 @@
+initial
+assume (= [dut.last] #b00)
+assume (= [init] true)
+assume (= [last] #b01)
+
+state 0
+assume (= [clk] false)
+assume (= [req] #b1111)
+
+state 1
+assume (= [clk] false)
+assume (= [req] #b1110)
+
+state 2
+assume (= [clk] false)
+assume (= [req] #b0111)

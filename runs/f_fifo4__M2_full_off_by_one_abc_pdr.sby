@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 20
+[engines]
+abc pdr
+[script]
+read_verilog -formal -DFORMAL fifo4__M2_full_off_by_one.v
+read_verilog -formal -DFORMAL h_fifo4.v
+prep -top h_fifo4
+[files]
+/home/claude/airtl/mut/fifo4__M2_full_off_by_one.v
+/home/claude/airtl/harness/h_fifo4.v
+/home/claude/airtl/harness/check.vh

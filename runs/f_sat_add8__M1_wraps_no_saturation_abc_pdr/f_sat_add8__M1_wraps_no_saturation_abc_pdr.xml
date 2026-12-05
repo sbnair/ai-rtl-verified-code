@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-02T18:39:55" hostname="vm" package="f_sat_add8__M1_wraps_no_saturation_abc_pdr" id="0" name="default" tests="1" errors="0" failures="1" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="FAIL"/>
+</properties>
+<testcase classname="default" name="default" time="0">
+<failure type="assert" message="FAIL" />
+</testcase>
+<system-out>SBY 18:39:54 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] Removing directory '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr'.
+SBY 18:39:54 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] Copy '/home/claude/airtl/mut/sat_add8__M1_wraps_no_saturation.v' to '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/src/sat_add8__M1_wraps_no_saturation.v'.
+SBY 18:39:54 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] Copy '/home/claude/airtl/harness/h_sat_add8.v' to '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/src/h_sat_add8.v'.
+SBY 18:39:54 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] Copy '/home/claude/airtl/harness/check.vh' to '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/src/check.vh'.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: abc pdr
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] base: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] base: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] prep: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] prep: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/model; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [0] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [1] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [2] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [3] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [4] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [5] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [6] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\a [7] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [0] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [1] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [2] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [3] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [4] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [5] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [6] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating undriven bit h_sat_add8.\b [7] like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: Warning: Treating a total of 16 undriven bits in h_sat_add8 like $anyseq.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] aig: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ======== ABC command line &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Warning: The network has no constraints.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 119. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Block =    1  Oblig =     1  Clause =     0  Call =     1 (sat=100.0%)  Cex =   0  Start =   0
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: SAT solving =     0.00 sec (  2.35 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: unsat     =     0.00 sec (  0.00 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: sat       =     0.00 sec (  2.35 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Generalize  =     0.00 sec (  0.00 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Push clause =     0.00 sec (  0.00 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Ternary sim =     0.00 sec (  0.09 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: CNF compute =     0.00 sec (  0.00 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Refinement  =     0.00 sec (  1.10 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: TOTAL       =     0.01 sec (100.00 %)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Output 0 of miter &quot;model/design_aiger&quot; was asserted in frame 0.  Time =     0.01 sec
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Status returned by engine: FAIL
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] smt2: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr; yosys-witness aiw2yw engine_0/trace.aiw model/design_aiger.ywa engine_0/trace_aiw.yw&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] smt2: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Converting AIGER witness trace 'engine_0/trace.aiw' to Yosys witness trace 'engine_0/trace_aiw.yw'...
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Using Yosys witness AIGER map file 'model/design_aiger.ywa'
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: Converted 1 time steps.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr; yosys-smtbmc -s yices --noprogress --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc --yw engine_0/trace_aiw.yw model/design_smt2.smt2&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Solver: yices
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  BMC failed!
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Assert failed in h_sat_add8: h_sat_add8.v:8.13-8.31 (_witness_.check_h_sat_add8_v_8_assert_11)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: ##   0:00:00  Status: FAILED
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] engine_0: finished (returncode=1)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] summary: engine_0 (abc pdr) returned FAIL
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] summary: counterexample trace: runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr/engine_0/trace.vcd
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] summary:   failed assertion h_sat_add8._witness_.check_h_sat_add8_v_8_assert_11 at h_sat_add8.v:8.13-8.31
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_abc_pdr] DONE (FAIL, rc=2)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

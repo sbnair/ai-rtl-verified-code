@@ -1,0 +1,30 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "latch_count": 6,
+  "input_count": 9,
+  "clocks": [
+    {"edge": "posedge", "input": 0, "offset": 0, "path": ["\\clk"]}
+  ],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\clk"]},
+    {"input": 1, "offset": 0, "path": ["\\req"]},
+    {"input": 2, "offset": 1, "path": ["\\req"]},
+    {"input": 3, "offset": 2, "path": ["\\req"]},
+    {"input": 4, "offset": 3, "path": ["\\req"]}
+  ],
+  "seqs": [],
+  "inits": [
+    {"input": 6, "offset": 1, "path": ["\\last"]},
+    {"input": 5, "offset": 0, "path": ["\\last"]},
+    {"input": 8, "offset": 1, "path": ["\\dut", "\\last"]},
+    {"input": 7, "offset": 0, "path": ["\\dut", "\\last"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_h_rr_arb4_v_14_assert_77"]
+  ],
+  "assumes": [
+    ["$flatten\\dut.$auto$formalff.cc:987:execute$198"],
+    ["$auto$formalff.cc:987:execute$195"]
+  ]
+}

@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 20
+[engines]
+smtbmc yices
+[script]
+read_verilog -formal -DFORMAL fifo4.v
+read_verilog -formal -DFORMAL h_fifo4.v
+prep -top h_fifo4
+[files]
+/home/claude/airtl/cand/fifo4.v
+/home/claude/airtl/harness/h_fifo4.v
+/home/claude/airtl/harness/check.vh

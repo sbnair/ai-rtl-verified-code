@@ -1,0 +1,8 @@
+# running in runs/e_evcnt16_4_bmc/src/
+read_verilog -formal -DFORMAL evcnt16.v
+read_verilog -formal -DFORMAL h_evcnt16.v
+prep -top h_evcnt16
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-02T18:50:11" hostname="vm" package="f_rr_arb4__M1_fixed_priority_smtbmc_yices" id="0" name="default" tests="1" errors="0" failures="2" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="FAIL"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+<failure type="FAIL" message="Task returned status FAIL." />
+</testcase>
+<testcase classname="default" name="Property ASSERT in h_rr_arb4 at h_rr_arb4.v:14.23-14.43" time="0" type="ASSERT" location="h_rr_arb4.v:14.23-14.43" id="_witness_.check_h_rr_arb4_v_14_assert_77" tracefile="engine_0/trace.vcd">
+<failure type="ASSERT" message="Property ASSERT in h_rr_arb4 at h_rr_arb4.v:14.23-14.43 failed. Trace file: engine_0/trace.vcd" />
+</testcase>
+<system-out>SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] Removing directory '/home/claude/airtl/runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices'.
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] Copy '/home/claude/airtl/mut/rr_arb4__M1_fixed_priority.v' to '/home/claude/airtl/runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/src/rr_arb4__M1_fixed_priority.v'.
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] Copy '/home/claude/airtl/harness/h_rr_arb4.v' to '/home/claude/airtl/runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/src/h_rr_arb4.v'.
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] Copy '/home/claude/airtl/harness/check.vh' to '/home/claude/airtl/runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/src/check.vh'.
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0: smtbmc yices
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] base: starting process &quot;cd runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] base: finished (returncode=0)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] prep: starting process &quot;cd runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] prep: finished (returncode=0)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] smt2: starting process &quot;cd runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] smt2: finished (returncode=0)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: starting process &quot;cd runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices; yosys-smtbmc -s yices --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: starting process &quot;cd runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices; yosys-smtbmc -s yices --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Solver: yices
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 18..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  BMC failed!
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Assert failed in h_rr_arb4: h_rr_arb4.v:14.23-14.43 (_witness_.check_h_rr_arb4_v_14_assert_77)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 17..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 16..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: ##   0:00:00  Status: failed
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 15..
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: finished (returncode=1)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.basecase: Status returned by engine for basecase: FAIL
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] engine_0.induction: terminating process
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] summary: engine_0 (smtbmc yices) returned FAIL for basecase
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] summary: counterexample trace [basecase]: runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices/engine_0/trace.vcd
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] summary:   failed assertion h_rr_arb4._witness_.check_h_rr_arb4_v_14_assert_77 at h_rr_arb4.v:14.23-14.43 step 2
+SBY 18:50:11 [runs/f_rr_arb4__M1_fixed_priority_smtbmc_yices] DONE (FAIL, rc=2)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

@@ -1,0 +1,13 @@
+[options]
+mode bmc
+depth 24
+[engines]
+smtbmc yices
+[script]
+read_verilog -formal -DFORMAL evcnt16__M2_sat_flag_one_early.v
+read_verilog -formal -DFORMAL h_evcnt16.v
+prep -top h_evcnt16
+[files]
+/home/claude/airtl/w4/evcnt16__M2_sat_flag_one_early.v
+/home/claude/airtl/w4/h_evcnt16.v
+/home/claude/airtl/harness/check.vh

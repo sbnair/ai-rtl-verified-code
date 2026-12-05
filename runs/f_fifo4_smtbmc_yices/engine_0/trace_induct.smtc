@@ -1,0 +1,139 @@
+initial
+assume (= [dut.count] #b101)
+assume (= [dut.rd] #b10)
+assume (= [dut.wr] #b10)
+assume (= [init] false)
+assume (= [n] #b101)
+assume (= [q0] #b00000000)
+assume (= [q1] #b10000000)
+assume (= [q2] #b10000000)
+assume (= [q3] #b00000000)
+assume (= (select [dut.mem] #b10) #b00000000)
+assume (= (select [dut.mem] #b11) #b10000000)
+assume (= (select [dut.mem] #b00) #b00000000)
+
+state 0
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 1
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 2
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 3
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 4
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 5
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 6
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 7
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 8
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 9
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 10
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 11
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 12
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 13
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 14
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 15
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 16
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 17
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)
+
+state 18
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] true)
+assume (= [push] false)
+
+state 19
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] true)
+assume (= [push] true)
+
+state 20
+assume (= [clk] false)
+assume (= [din] #b00000000)
+assume (= [pop] false)
+assume (= [push] false)

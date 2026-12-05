@@ -1,0 +1,13 @@
+{
+  "format": "Yosys Witness Trace",
+  "generator": "yosys-witness aiw2yw",
+  "clocks": [],
+  "signals": [
+    {"path": ["\\a"], "width": 8, "offset": 0, "init_only": false},
+    {"path": ["\\b"], "width": 8, "offset": 0, "init_only": false},
+    {"path": ["\\clk"], "width": 1, "offset": 0, "init_only": false}
+  ],
+  "steps": [
+    {"bits": "01001010010010100"}
+  ]
+}

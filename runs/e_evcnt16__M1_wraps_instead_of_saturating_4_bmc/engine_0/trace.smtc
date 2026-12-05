@@ -1,0 +1,76 @@
+initial
+assume (= [dut.cnt] #b0000)
+assume (= [init] true)
+assume (= [n] #b00000)
+
+state 0
+assume (= [clk] false)
+assume (= [inc] false)
+
+state 1
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 2
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 3
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 4
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 5
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 6
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 7
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 8
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 9
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 10
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 11
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 12
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 13
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 14
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 15
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 16
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 17
+assume (= [clk] false)
+assume (= [inc] false)

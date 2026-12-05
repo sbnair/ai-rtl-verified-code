@@ -1,0 +1,170 @@
+[
+ {
+  "design": "sat_add8",
+  "version": "AI one-shot candidate",
+  "first_fail": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "secs": 0.6
+ },
+ {
+  "design": "sat_add8",
+  "version": "M1_wraps_no_saturation",
+  "first_fail": [
+   7,
+   13,
+   3,
+   10,
+   2
+  ],
+  "secs": 0.5
+ },
+ {
+  "design": "sat_add8",
+  "version": "M2_neg_clamp_off_by_one",
+  "first_fail": [
+   19,
+   13,
+   3,
+   15,
+   2
+  ],
+  "secs": 0.6
+ },
+ {
+  "design": "sat_add8",
+  "version": "M3_only_positive_overflow",
+  "first_fail": [
+   19,
+   13,
+   3,
+   15,
+   2
+  ],
+  "secs": 0.6
+ },
+ {
+  "design": "fifo4",
+  "version": "AI one-shot candidate",
+  "first_fail": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "secs": 0.7
+ },
+ {
+  "design": "fifo4",
+  "version": "M1_push_dropped_when_full_with_pop",
+  "first_fail": [
+   23,
+   72,
+   6,
+   25,
+   32
+  ],
+  "secs": 0.8
+ },
+ {
+  "design": "fifo4",
+  "version": "M2_full_off_by_one",
+  "first_fail": [
+   17,
+   67,
+   4,
+   6,
+   23
+  ],
+  "secs": 0.8
+ },
+ {
+  "design": "fifo4",
+  "version": "M3_pop_when_empty_underflows",
+  "first_fail": [
+   3,
+   4,
+   26,
+   39,
+   5
+  ],
+  "secs": 0.8
+ },
+ {
+  "design": "rr_arb4",
+  "version": "AI one-shot candidate",
+  "first_fail": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "secs": 1.0
+ },
+ {
+  "design": "rr_arb4",
+  "version": "M1_fixed_priority",
+  "first_fail": [
+   3,
+   11,
+   2,
+   4,
+   2
+  ],
+  "secs": 0.8
+ },
+ {
+  "design": "rr_arb4",
+  "version": "M2_search_starts_at_last",
+  "first_fail": [
+   3,
+   12,
+   4,
+   4,
+   2
+  ],
+  "secs": 1.0
+ },
+ {
+  "design": "evcnt16",
+  "version": "AI one-shot candidate",
+  "first_fail": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "secs": 0.5
+ },
+ {
+  "design": "evcnt16",
+  "version": "M1_wraps_instead_of_saturating",
+  "first_fail": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "secs": 0.5
+ },
+ {
+  "design": "evcnt16",
+  "version": "M2_sat_flag_one_early",
+  "first_fail": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "secs": 0.5
+ }
+]

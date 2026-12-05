@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 20
+[engines]
+abc pdr
+[script]
+read_verilog -formal -DFORMAL evcnt16.v
+read_verilog -formal -DFORMAL h_evcnt16.v
+prep -top h_evcnt16
+[files]
+/home/claude/airtl/cand/evcnt16.v
+/home/claude/airtl/harness/h_evcnt16.v
+/home/claude/airtl/harness/check.vh

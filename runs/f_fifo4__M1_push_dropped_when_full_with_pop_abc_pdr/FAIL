@@ -1,0 +1,7 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+engine_0 (abc pdr) returned FAIL
+counterexample trace: engine_0/trace.vcd
+counterexample trace: engine_0/trace.yw
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_17_assert_38 at h_fifo4.v:17.5-17.24 step 6
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_17_assert_40 at h_fifo4.v:17.26-17.51 step 6

@@ -1,0 +1,66 @@
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] Removing directory '/home/claude/airtl/runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc'.
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] Copy '/home/claude/airtl/w4/evcnt16__M1_wraps_instead_of_saturating.v' to '/home/claude/airtl/runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/src/evcnt16__M1_wraps_instead_of_saturating.v'.
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] Copy '/home/claude/airtl/w4/h_evcnt16.v' to '/home/claude/airtl/runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/src/h_evcnt16.v'.
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] Copy '/home/claude/airtl/harness/check.vh' to '/home/claude/airtl/runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/src/check.vh'.
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: smtbmc yices
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] base: starting process "cd runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] base: finished (returncode=0)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] prep: starting process "cd runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/model; yosys -ql design_prep.log design_prep.ys"
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] prep: finished (returncode=0)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] smt2: starting process "cd runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] smt2: finished (returncode=0)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: starting process "cd runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc; yosys-smtbmc -s yices --presat --unroll --noprogress -t 24  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Solver: yices
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 10..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 10..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 11..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 11..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 12..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 12..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 13..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 13..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 14..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 14..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 15..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 15..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 16..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 16..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assumptions in step 17..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Checking assertions in step 17..
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  BMC failed!
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Assert failed in h_evcnt16: h_evcnt16.v:9.29-9.49 (_witness_.check_h_evcnt16_v_9_assert_14)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Assert failed in h_evcnt16: h_evcnt16.v:9.51-9.81 (_witness_.check_h_evcnt16_v_9_assert_16)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: ##   0:00:00  Status: failed
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: finished (returncode=1)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] engine_0: Status returned by engine: FAIL
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] summary: engine_0 (smtbmc yices) returned FAIL
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] summary: counterexample trace: runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc/engine_0/trace.vcd
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] summary:   failed assertion h_evcnt16._witness_.check_h_evcnt16_v_9_assert_14 at h_evcnt16.v:9.29-9.49 step 17
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] summary:   failed assertion h_evcnt16._witness_.check_h_evcnt16_v_9_assert_16 at h_evcnt16.v:9.51-9.81 step 17
+SBY 19:02:32 [runs/e_evcnt16__M1_wraps_instead_of_saturating_4_bmc] DONE (FAIL, rc=2)

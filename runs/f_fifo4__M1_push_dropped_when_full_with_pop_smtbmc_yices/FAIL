@@ -1,0 +1,11 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+engine_0 (smtbmc yices) returned FAIL for basecase
+counterexample trace [basecase]: engine_0/trace.vcd
+counterexample trace [basecase]: engine_0/trace.yw
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_17_assert_38 at h_fifo4.v:17.5-17.24 step 6
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_17_assert_40 at h_fifo4.v:17.26-17.51 step 6
+counterexample trace [induction]: engine_0/trace_induct.vcd
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_17_assert_38 at h_fifo4.v:17.5-17.24
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_17_assert_40 at h_fifo4.v:17.26-17.51
+  failed assertion h_fifo4._witness_.check_h_fifo4_v_18_assert_47 at h_fifo4.v:18.17-18.36

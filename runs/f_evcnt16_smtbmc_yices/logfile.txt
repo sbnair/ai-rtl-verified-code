@@ -1,0 +1,97 @@
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] Removing directory '/home/claude/airtl/runs/f_evcnt16_smtbmc_yices'.
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] Copy '/home/claude/airtl/cand/evcnt16.v' to '/home/claude/airtl/runs/f_evcnt16_smtbmc_yices/src/evcnt16.v'.
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] Copy '/home/claude/airtl/harness/h_evcnt16.v' to '/home/claude/airtl/runs/f_evcnt16_smtbmc_yices/src/h_evcnt16.v'.
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] Copy '/home/claude/airtl/harness/check.vh' to '/home/claude/airtl/runs/f_evcnt16_smtbmc_yices/src/check.vh'.
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0: smtbmc yices
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] base: starting process "cd runs/f_evcnt16_smtbmc_yices/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] base: finished (returncode=0)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] prep: starting process "cd runs/f_evcnt16_smtbmc_yices/model; yosys -ql design_prep.log design_prep.ys"
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] prep: finished (returncode=0)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] smt2: starting process "cd runs/f_evcnt16_smtbmc_yices/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] smt2: finished (returncode=0)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: starting process "cd runs/f_evcnt16_smtbmc_yices; yosys-smtbmc -s yices --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: starting process "cd runs/f_evcnt16_smtbmc_yices; yosys-smtbmc -s yices --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Solver: yices
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 18..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 17..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 16..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 15..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 14..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 13..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 12..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 7..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 12..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 12..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 6..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 13..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 15..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 15..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 16..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 16..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Temporal induction failed!
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Assert failed in h_evcnt16: h_evcnt16.v:9.29-9.49 (_witness_.check_h_evcnt16_v_9_assert_16)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 17..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 17..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Assert failed in h_evcnt16: h_evcnt16.v:9.51-9.85 (_witness_.check_h_evcnt16_v_9_assert_18)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Writing trace to VCD file: engine_0/trace_induct.vcd
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 18..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 18..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 19..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 19..
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Writing trace to constraints file: engine_0/trace_induct.smtc
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: finished (returncode=0)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace_induct.yw
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: ##   0:00:00  Status: failed
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: finished (returncode=1)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] engine_0.induction: Status returned by engine for induction: FAIL
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary: engine_0 (smtbmc yices) returned pass for basecase
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary: engine_0 (smtbmc yices) returned FAIL for induction
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary: counterexample trace [induction]: runs/f_evcnt16_smtbmc_yices/engine_0/trace_induct.vcd
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary:   failed assertion h_evcnt16._witness_.check_h_evcnt16_v_9_assert_16 at h_evcnt16.v:9.29-9.49
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] summary:   failed assertion h_evcnt16._witness_.check_h_evcnt16_v_9_assert_18 at h_evcnt16.v:9.51-9.85
+SBY 19:00:14 [runs/f_evcnt16_smtbmc_yices] DONE (UNKNOWN, rc=4)

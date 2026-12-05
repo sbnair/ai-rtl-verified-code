@@ -1,0 +1,8 @@
+# running in runs/f_rr_arb4__M1_fixed_priority_abc_pdr/src/
+read_verilog -formal -DFORMAL rr_arb4__M1_fixed_priority.v
+read_verilog -formal -DFORMAL h_rr_arb4.v
+prep -top h_rr_arb4
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,24 @@
+initial
+assume (= [dut.cnt] #b1111111111111111)
+assume (= [init] false)
+assume (= [n] #b01111111111111111)
+
+state 0
+assume (= [clk] false)
+assume (= [inc] false)
+
+state 1
+assume (= [clk] false)
+assume (= [inc] false)
+
+state 2
+assume (= [clk] false)
+assume (= [inc] false)
+
+state 3
+assume (= [clk] false)
+assume (= [inc] true)
+
+state 4
+assume (= [clk] false)
+assume (= [inc] false)

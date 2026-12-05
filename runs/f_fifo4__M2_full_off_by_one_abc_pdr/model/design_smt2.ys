@@ -1,0 +1,8 @@
+# running in runs/f_fifo4__M2_full_off_by_one_abc_pdr/model/
+read_rtlil design_prep.il
+hierarchy -smtcheck
+delete */t:$print
+formalff -assume
+dffunmap
+stat
+write_smt2 -wires design_smt2.smt2

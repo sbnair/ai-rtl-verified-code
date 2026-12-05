@@ -1,0 +1,8 @@
+# running in runs/f_rr_arb4__M2_search_starts_at_last_abc_pdr/src/
+read_verilog -formal -DFORMAL rr_arb4__M2_search_starts_at_last.v
+read_verilog -formal -DFORMAL h_rr_arb4.v
+prep -top h_rr_arb4
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

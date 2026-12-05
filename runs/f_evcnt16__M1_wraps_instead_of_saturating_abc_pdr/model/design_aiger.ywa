@@ -1,0 +1,57 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.71+34 (git sha1 e419c4eef, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "latch_count": 35,
+  "input_count": 35,
+  "clocks": [
+    {"edge": "posedge", "input": 0, "offset": 0, "path": ["\\clk"]}
+  ],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\clk"]},
+    {"input": 1, "offset": 0, "path": ["\\inc"]}
+  ],
+  "seqs": [],
+  "inits": [
+    {"input": 34, "offset": 16, "path": ["\\n"]},
+    {"input": 33, "offset": 15, "path": ["\\n"]},
+    {"input": 32, "offset": 14, "path": ["\\n"]},
+    {"input": 31, "offset": 13, "path": ["\\n"]},
+    {"input": 30, "offset": 12, "path": ["\\n"]},
+    {"input": 29, "offset": 11, "path": ["\\n"]},
+    {"input": 28, "offset": 10, "path": ["\\n"]},
+    {"input": 27, "offset": 9, "path": ["\\n"]},
+    {"input": 26, "offset": 8, "path": ["\\n"]},
+    {"input": 25, "offset": 7, "path": ["\\n"]},
+    {"input": 24, "offset": 6, "path": ["\\n"]},
+    {"input": 23, "offset": 5, "path": ["\\n"]},
+    {"input": 22, "offset": 4, "path": ["\\n"]},
+    {"input": 21, "offset": 3, "path": ["\\n"]},
+    {"input": 20, "offset": 2, "path": ["\\n"]},
+    {"input": 19, "offset": 1, "path": ["\\n"]},
+    {"input": 18, "offset": 0, "path": ["\\n"]},
+    {"input": 17, "offset": 15, "path": ["\\dut", "\\cnt"]},
+    {"input": 16, "offset": 14, "path": ["\\dut", "\\cnt"]},
+    {"input": 15, "offset": 13, "path": ["\\dut", "\\cnt"]},
+    {"input": 14, "offset": 12, "path": ["\\dut", "\\cnt"]},
+    {"input": 13, "offset": 11, "path": ["\\dut", "\\cnt"]},
+    {"input": 12, "offset": 10, "path": ["\\dut", "\\cnt"]},
+    {"input": 11, "offset": 9, "path": ["\\dut", "\\cnt"]},
+    {"input": 10, "offset": 8, "path": ["\\dut", "\\cnt"]},
+    {"input": 9, "offset": 7, "path": ["\\dut", "\\cnt"]},
+    {"input": 8, "offset": 6, "path": ["\\dut", "\\cnt"]},
+    {"input": 7, "offset": 5, "path": ["\\dut", "\\cnt"]},
+    {"input": 6, "offset": 4, "path": ["\\dut", "\\cnt"]},
+    {"input": 5, "offset": 3, "path": ["\\dut", "\\cnt"]},
+    {"input": 4, "offset": 2, "path": ["\\dut", "\\cnt"]},
+    {"input": 3, "offset": 1, "path": ["\\dut", "\\cnt"]},
+    {"input": 2, "offset": 0, "path": ["\\dut", "\\cnt"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_h_evcnt16_v_9_assert_14"],
+    ["\\_witness_", "\\check_h_evcnt16_v_9_assert_16"]
+  ],
+  "assumes": [
+    ["$flatten\\dut.$auto$formalff.cc:987:execute$88"],
+    ["$auto$formalff.cc:987:execute$91"]
+  ]
+}

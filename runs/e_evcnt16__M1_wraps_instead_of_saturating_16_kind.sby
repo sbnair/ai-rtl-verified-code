@@ -1,0 +1,13 @@
+[options]
+mode prove
+depth 4
+[engines]
+smtbmc yices
+[script]
+read_verilog -formal -DFORMAL evcnt16__M1_wraps_instead_of_saturating.v
+read_verilog -formal -DFORMAL h_evcnt16.v
+prep -top h_evcnt16
+[files]
+/home/claude/airtl/mut/evcnt16__M1_wraps_instead_of_saturating.v
+/home/claude/airtl/harness/h_evcnt16.v
+/home/claude/airtl/harness/check.vh

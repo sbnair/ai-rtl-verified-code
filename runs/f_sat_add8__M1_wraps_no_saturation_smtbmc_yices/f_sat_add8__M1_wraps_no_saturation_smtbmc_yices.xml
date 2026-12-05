@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-02T18:39:55" hostname="vm" package="f_sat_add8__M1_wraps_no_saturation_smtbmc_yices" id="0" name="default" tests="1" errors="0" failures="2" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="FAIL"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+<failure type="FAIL" message="Task returned status FAIL." />
+</testcase>
+<testcase classname="default" name="Property ASSERT in h_sat_add8 at h_sat_add8.v:8.13-8.31" time="0" type="ASSERT" location="h_sat_add8.v:8.13-8.31" id="_witness_.check_h_sat_add8_v_8_assert_11" tracefile="engine_0/trace.vcd">
+<failure type="ASSERT" message="Property ASSERT in h_sat_add8 at h_sat_add8.v:8.13-8.31 failed. Trace file: engine_0/trace.vcd" />
+</testcase>
+<system-out>SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] Removing directory '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices'.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] Copy '/home/claude/airtl/mut/sat_add8__M1_wraps_no_saturation.v' to '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/src/sat_add8__M1_wraps_no_saturation.v'.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] Copy '/home/claude/airtl/harness/h_sat_add8.v' to '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/src/h_sat_add8.v'.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] Copy '/home/claude/airtl/harness/check.vh' to '/home/claude/airtl/runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/src/check.vh'.
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0: smtbmc yices
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] base: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] base: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] prep: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] prep: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] smt2: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] smt2: finished (returncode=0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices; yosys-smtbmc -s yices --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.induction: starting process &quot;cd runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices; yosys-smtbmc -s yices --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  BMC failed!
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Assert failed in h_sat_add8: h_sat_add8.v:8.13-8.31 (_witness_.check_h_sat_add8_v_8_assert_11)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to VCD file: engine_0/trace.vcd
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_tb.v
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to constraints file: engine_0/trace.smtc
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace.yw
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: ##   0:00:00  Status: failed
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.induction: ##   0:00:00  Solver: yices
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: finished (returncode=1)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.basecase: Status returned by engine for basecase: FAIL
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] engine_0.induction: terminating process
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] summary: engine_0 (smtbmc yices) returned FAIL for basecase
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] summary: counterexample trace [basecase]: runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices/engine_0/trace.vcd
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] summary:   failed assertion h_sat_add8._witness_.check_h_sat_add8_v_8_assert_11 at h_sat_add8.v:8.13-8.31
+SBY 18:39:55 [runs/f_sat_add8__M1_wraps_no_saturation_smtbmc_yices] DONE (FAIL, rc=2)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>
